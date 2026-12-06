@@ -1,0 +1,25 @@
+Required Skills & Qualifications:
+
+Bachelors degree in Data Science, Statistics, Computer Science, or related field.
+Proficiency in SQL, Python/R, and data visualization tools (Power BI, Tableau).
+Strong knowledge of statistical methods and data modeling.
+Excellent problem-solving and communication skills.
+Ability to work with large datasets and maintain attention to detail.
+Preferred Qualifications:
+
+Experience with cloud platforms (Azure, AWS, GCP).
+Knowledge of machine learning basics.
+Familiarity with ETL processes and data warehousing.
+
+
+Role: Other
+Industry Type: IT Services & Consulting
+Department: Other
+Employment Type: Full Time, Permanent
+Role Category: Other
+Education
+UG: Any Graduate
+Key Skills
+Skills highlighted with ‘‘ are preferred keyskills
+Power BIData AnalysisTableauData VisualizationData Analytics
+SQL

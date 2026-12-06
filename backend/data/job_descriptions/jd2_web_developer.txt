@@ -1,0 +1,18 @@
+Design, develop, and maintain responsive websites and web applications.
+Create user-friendly interfaces using HTML, CSS, JavaScript, and relevant frameworks.
+Develop and integrate backend services and APIs.
+Troubleshoot website issues and optimize performance.
+Ensure website compatibility, security, and functionality across browsers and devices.
+
+
+Disclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.
+Role: Full Stack Developer
+Industry Type: IT Services & Consulting
+Department: Engineering - Software & QA
+Employment Type: Full Time, Permanent
+Role Category: Software Development
+Education
+UG: Any Graduate
+PG: Any Postgraduate
+Key Skills
+angularbabelcode qualitycssdatabase managementeslintfront-end developmenthtmljavascriptjsprogrammingprogramming languagesreactsqlweb applicationsweb developerweb developmentwebpack

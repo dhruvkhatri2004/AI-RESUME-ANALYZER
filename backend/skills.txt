@@ -1,0 +1,124 @@
+python
+java
+c++
+c#
+javascript
+typescript
+php
+kotlin
+swift
+matlab
+sql
+bash
+html
+css
+react
+angular
+vue
+node.js
+express
+django
+flask
+fastapi
+bootstrap
+tailwind
+rest api
+json
+mysql
+postgresql
+mongodb
+sqlite
+oracle
+redis
+firebase
+machine learning
+deep learning
+nlp
+natural language processing
+computer vision
+data analysis
+data visualization
+data science
+pandas
+numpy
+scikit-learn
+tensorflow
+keras
+pytorch
+opencv
+matplotlib
+seaborn
+power bi
+tableau
+excel
+statistics
+git
+github
+docker
+kubernetes
+linux
+jenkins
+aws
+azure
+google cloud
+postman
+jira
+figma
+data structures
+algorithms
+oop
+operating system
+computer networks
+dbms
+cloud computing
+cybersecurity
+ethical hacking
+iot
+blockchain
+android
+flutter
+spring boot
+selenium
+devops
+agile
+communication
+teamwork
+leadership
+problem solving
+time management
+critical thinking
+api
+python development
+rest
+financial services
+investment banking
+cloud
+fast
+babel
+code quality
+database management
+eslint
+front-end development
+js
+programming
+programming languages
+web applications
+web developer
+web development
+data analytics
+java development
+core java development
+hibernate
+j2ee development
+microservices
+ai
+ai & machine learning
+analytics
+classification
+clustering
+crm
+embedded
+internship
+iso 27001
+regression
+research

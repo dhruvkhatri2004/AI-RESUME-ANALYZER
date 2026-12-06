@@ -1,0 +1,38 @@
+Join MSET as an AI & ML Intern and work on real-world machine learning projects. This internship is designed for students who have completed our AI & Machine Learning course.
+01
+What you ll do
+-Assist in building and training machine learning models for loyalty analytics
+-Preprocess and clean datasets for model training
+-Help evaluate model performance and suggest improvements
+-Document research findings and model architectures
+-Collaborate with senior data scientists on production projects
+02
+What you bring
+-Currently enrolled in or recently completed a CS/Data Science degree
+-Completion of MSET AI & Machine Learning course (or equivalent)
+-Basic proficiency in Python, NumPy, and Pandas
+-Understanding of fundamental ML concepts (regression, classification, clustering)
+-Eagerness to learn and grow in a fast-paced environment
+03
+Benefits
+-Stipend of INR 15,000-25,000 per month
+-Certificate of completion
+-Mentorship from senior data scientists
+-Possibility of full-time conversion
+-Real-world project experience
+04
+About the team
+You ll join a senior, embedded team across Dubai, Bangalore and Chandigarh building the loyalty, CRM, data and AI platforms behind the world s biggest brands. We lead with outcomes, work in the open, and wrap every engagement in ISO 27001 controls.
+
+
+Disclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.
+Role: Data Science & Machine Learning - Other
+Industry Type: IT Services & Consulting
+Department: Data Science & Analytics
+Employment Type: Full Time, Permanent
+Role Category: Data Science & Machine Learning
+Education
+UG: Any Graduate
+PG: Any Postgraduate
+Key Skills
+aiai & machine learninganalyticsclassificationclusteringcrmdata scienceembeddedinternshipiso 27001machine learningmlnumpypandaspythonregressionresearch
