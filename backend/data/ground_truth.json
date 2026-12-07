@@ -1,0 +1,56 @@
+{
+  "resume1_python.pdf": [
+    "python", "sql", "flask", "flask-restful", "sqlite", "mysql",
+    "git", "github", "vs code", "postman", "rest api", "oop",
+    "debugging", "testing", "problem solving", "teamwork", "communication"
+  ],
+  "resume2_web.pdf": [
+    "html", "css", "javascript", "react", "react hooks", "react router",
+    "flexbox", "css grid", "responsive design", "bootstrap", "git", "github",
+    "vs code", "chrome devtools", "npm", "dom", "rest api", "json",
+    "accessibility", "teamwork", "communication", "problem solving"
+  ],
+  "resume3_data.pdf": [
+    "python", "sql", "pandas", "numpy", "data cleaning", "data analysis",
+    "exploratory data analysis", "excel", "pivot tables", "power bi",
+    "data visualization", "jupyter notebook", "vs code", "git",
+    "communication", "teamwork", "problem solving"
+  ],
+  "resume4_java.pdf": [
+    "java", "sql", "javascript", "spring boot", "spring mvc",
+    "spring data jpa", "hibernate", "rest api", "mysql", "git", "github",
+    "maven", "postman", "intellij idea", "eclipse", "oop",
+    "exception handling", "mvc", "debugging", "problem solving",
+    "teamwork", "communication"
+  ],
+  "resume5_ml.pdf": [
+    "python", "sql", "java", "machine learning", "deep learning", "nlp",
+    "natural language processing", "scikit-learn", "tensorflow", "keras",
+    "regression", "classification", "clustering", "logistic regression",
+    "naive bayes", "tf-idf", "tokenization", "sentiment analysis",
+    "word embeddings", "cnn", "feature engineering", "data cleaning",
+    "data analysis", "pandas", "numpy", "matplotlib", "seaborn",
+    "jupyter notebook", "google colab", "git", "problem solving", "teamwork"
+  ],
+  "resume6_weak.pdf": [
+    "ms word", "communication"
+  ],
+  "resume7_fresher.pdf": [
+    "ms word", "excel", "powerpoint", "accounting", "communication",
+    "teamwork", "time management"
+  ],
+  "resume8_mixed.pdf": [
+    "html", "css", "javascript", "python", "vs code", "chrome devtools",
+    "excel", "debugging", "computer networks", "communication", "teamwork",
+    "time management", "problem solving"
+  ],
+  "resume9_noskills.pdf": [],
+  "resume10_long.pdf": [
+    "python", "java", "c", "sql", "javascript", "html", "css", "bootstrap",
+    "responsive design", "react", "mysql", "sqlite", "pandas", "numpy",
+    "matplotlib", "data cleaning", "data analysis", "excel", "git", "github",
+    "vs code", "jupyter notebook", "postman", "linux", "debugging",
+    "unit testing", "communication", "teamwork", "time management",
+    "problem solving"
+  ]
+}

@@ -325,3 +325,46 @@ button:disabled {
     break-inside: avoid;
   }
 }
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px 16px 0;
+  flex-wrap: wrap;
+}
+.tab {
+  background: #e5e7eb;
+  color: #1f2937;
+}
+.tab.active {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.file-list {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.rank-table-wrap {
+  overflow-x: auto;
+}
+.rank-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.rank-table th,
+.rank-table td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+}
+.rank-table th {
+  color: #6b7280;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
