@@ -35,4 +35,4 @@ Education
 UG: Any Graduate
 PG: Any Postgraduate
 Key Skills
-aiai & machine learninganalyticsclassificationclusteringcrmdata scienceembeddedinternshipiso 27001machine learningmlnumpypandaspythonregressionresearch
+ai,ai & machine learning,analytics,classification,clustering,crm,data science,embedded,internship,iso 27001,machine learning,ml,numpy,pandas,python,regression,research

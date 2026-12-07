@@ -19,7 +19,5 @@ Employment Type: Full Time, Permanent
 Role Category: Other
 Education
 UG: Any Graduate
-Key Skills
-Skills highlighted with ‘‘ are preferred keyskills
-Power BIData AnalysisTableauData VisualizationData Analytics
-SQL
+Key Skills:
+Power BI,Data Analysis,Tableau,Data Visualization,Data Analytics,SQL

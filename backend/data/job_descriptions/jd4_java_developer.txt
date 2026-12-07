@@ -16,7 +16,5 @@ Employment Type: Full Time, Permanent
 Role Category: Other
 Education
 UG: B.C.A. in Any Specialization, B.Sc in Any Specialization, B.Tech / B.E. in Any Specialization
-Key Skills
-Skills highlighted with ‘‘ are preferred keyskills
-Java DevelopmentCore Java Development
-HibernateJava Spring BootJ2Ee DevelopmentSpring BootMicroservices
+Key Skills:
+Java Development,Core Java Development,Hibernate,Java Spring Boot,J2Ee Development,Spring Boot,Microservices

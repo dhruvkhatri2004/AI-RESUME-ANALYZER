@@ -38,7 +38,5 @@ Employment Type: Full Time, Permanent
 Role Category: BFSI, Investments & Trading - Other
 Education
 UG: Any Graduate
-Key Skills
-Skills highlighted with ‘‘ are preferred keyskills
-APIPython
-RestFinancial ServicesInvestment BankingDjangoCloudFast APIPython DevelopmentFastAWSFlask
+Key Skills:
+API,Python,Rest,Financial Services,Investment Banking,Django,Cloud,Fast API,Python Development,Fast,AWS,Flask

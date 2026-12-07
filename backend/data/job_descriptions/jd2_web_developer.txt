@@ -14,5 +14,5 @@ Role Category: Software Development
 Education
 UG: Any Graduate
 PG: Any Postgraduate
-Key Skills
-angularbabelcode qualitycssdatabase managementeslintfront-end developmenthtmljavascriptjsprogrammingprogramming languagesreactsqlweb applicationsweb developerweb developmentwebpack
+Key Skills:
+angular,babel,code quality,css,database management,eslint,front-end development,html,javascript,js,programming,programming languages,react,sql,web applications,web developer,web development,webpack
