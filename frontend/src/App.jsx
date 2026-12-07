@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import axios from "axios";
 import "./App.css";
+import DropZone from "./DropZone";
 
 const API_URL = "http://127.0.0.1:8000";
 
@@ -55,6 +56,13 @@ export default function App() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [result, setResult] = useState(null);
+  const resultRef = useRef(null);
+
+  useEffect(() => {
+    if (result && resultRef.current) {
+      resultRef.current.scrollIntoView({ behavior: "smooth" });
+    }
+  }, [result]);
 
   const handleAnalyze = async () => {
     setError("");
@@ -100,6 +108,18 @@ export default function App() {
     setResult(null);
   };
 
+  const handleDownload = () => {
+    const blob = new Blob([JSON.stringify(result, null, 2)], {
+      type: "application/json",
+    });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "resume-analysis.json";
+    link.click();
+    URL.revokeObjectURL(url);
+  };
+
   const color = result ? scoreColor(result.final_score) : "#2563eb";
   const candidate = result?.candidate;
 
@@ -110,16 +130,10 @@ export default function App() {
         <p>Upload your resume, paste a job description, and see how well they match.</p>
       </div>
 
-      <div className="card">
+      <div className="card no-print">
         <div className="field">
-          <label htmlFor="resume">1. Upload resume (PDF)</label>
-          <input
-            id="resume"
-            type="file"
-            accept=".pdf,application/pdf"
-            onChange={(e) => setFile(e.target.files[0] || null)}
-          />
-          {file && <div className="file-name">Selected: {file.name}</div>}
+          <label>1. Upload resume (PDF)</label>
+          <DropZone file={file} onFile={setFile} onError={setError} />
         </div>
 
         <div className="field">
@@ -145,10 +159,10 @@ export default function App() {
         </div>
       </div>
 
-      {error && <div className="error">{error}</div>}
+      {error && <div className="error no-print">{error}</div>}
 
       {loading && (
-        <div className="loading">
+        <div className="loading no-print">
           <div className="spinner" />
           Analyzing your resume. This can take a few seconds...
         </div>
@@ -156,6 +170,16 @@ export default function App() {
 
       {result && (
         <>
+          <div ref={resultRef} />
+
+          {result.warnings && result.warnings.length > 0 && (
+            <div className="warning">
+              {result.warnings.map((w, i) => (
+                <p key={i}>{w}</p>
+              ))}
+            </div>
+          )}
+
           <div className="card">
             <div className="score-section">
               <div
@@ -184,6 +208,15 @@ export default function App() {
                 <Bar label="Resume completeness" value={result.score_breakdown.completeness} />
                 <Bar label="Length and format" value={result.score_breakdown.length_format} />
               </div>
+            </div>
+
+            <div className="buttons no-print" style={{ marginTop: 16 }}>
+              <button className="btn-secondary" onClick={handleDownload}>
+                Download report (JSON)
+              </button>
+              <button className="btn-secondary" onClick={() => window.print()}>
+                Print / Save as PDF
+              </button>
             </div>
           </div>
 

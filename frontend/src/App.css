@@ -254,3 +254,74 @@ button:disabled {
   margin-bottom: 8px;
   line-height: 1.5;
 }
+.dropzone {
+  border: 2px dashed #9ca3af;
+  border-radius: 10px;
+  background: #f9fafb;
+  padding: 26px 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.dropzone:hover {
+  background: #eff6ff;
+  border-color: #2563eb;
+}
+.dropzone.dragging {
+  background: #dbeafe;
+  border-color: #2563eb;
+}
+.dropzone.has-file {
+  border-style: solid;
+  border-color: #16a34a;
+  background: #f0fdf4;
+  text-align: left;
+  padding: 14px 16px;
+}
+.drop-text strong {
+  display: block;
+  margin-bottom: 4px;
+}
+.drop-text span {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+.file-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.file-size {
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+.warning {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #92400e;
+  padding: 12px 14px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+.warning p {
+  margin: 0 0 6px;
+}
+.warning p:last-child {
+  margin-bottom: 0;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff;
+  }
+  .card {
+    box-shadow: none;
+    border: 1px solid #e5e7eb;
+    break-inside: avoid;
+  }
+}

@@ -42,14 +42,27 @@ def analyze(resume_text, jd_text):
         2,
     )
 
-    # 6. Suggestions
+        # 6. Suggestions
     suggestions = build_suggestions(
         gap, missing_parts, word_count, resume_text, info, experience, jd_experience
     )
 
+    # 7. Warnings
+    warnings = []
+    if not jd["required"] and not jd["preferred"]:
+        warnings.append(
+            "No known skills were found in the job description, so the skill "
+            "match is 0. Paste a fuller job description, or add its skills to skills.txt."
+        )
+    if not skills:
+        warnings.append(
+            "No known skills were found in the resume. Make sure it has a clear Skills section."
+        )
+
     return {
         "final_score": final,
         "grade": grade(final),
+        "warnings": warnings,
         "score_breakdown": {
             "skill_match": skill_score,
             "text_similarity_raw": similarity,
